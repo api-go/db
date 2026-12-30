@@ -9,10 +9,10 @@ require (
 	github.com/api-go/file v1.5.11
 	github.com/api-go/id v1.5.10
 	github.com/api-go/jsmod v1.5.6
-	github.com/api-go/log v1.5.21
-	github.com/api-go/redis v1.5.25
+	github.com/api-go/log v1.5.26
+	github.com/api-go/redis v1.5.27
 	github.com/api-go/safe v1.5.6
-	github.com/api-go/shell v1.5.9
+	github.com/api-go/shell v1.5.10
 	github.com/go-sql-driver/mysql v1.10.0
 	github.com/jackc/pgx/v5 v5.9.2
 	github.com/mitchellh/mapstructure v1.5.0

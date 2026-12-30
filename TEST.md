@@ -1,3 +1,7 @@
+## v1.5.28
+
+- GOWORK=off 下 go mod verify、go test -v ./... 和 go test -bench=. ./... 通过。基准输出 2 项。导出工具不可用，使用 go doc -all 与导出源码交叉核对。
+
 # @go/db 测试报告
 
 ## v1.5.23 发布验证（2026-10-23）
