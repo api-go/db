@@ -4,14 +4,14 @@ go 1.25.0
 
 require (
 	github.com/api-go/cast v1.5.9
-	github.com/api-go/config v1.5.10
-	github.com/api-go/crypto v1.5.11
-	github.com/api-go/file v1.5.11
+	github.com/api-go/config v1.5.11
+	github.com/api-go/crypto v1.5.12
+	github.com/api-go/file v1.5.12
 	github.com/api-go/id v1.5.10
 	github.com/api-go/jsmod v1.5.6
-	github.com/api-go/log v1.5.26
-	github.com/api-go/redis v1.5.27
-	github.com/api-go/safe v1.5.6
+	github.com/api-go/log v1.5.28
+	github.com/api-go/redis v1.5.28
+	github.com/api-go/safe v1.5.7
 	github.com/api-go/shell v1.5.10
 	github.com/go-sql-driver/mysql v1.10.0
 	github.com/jackc/pgx/v5 v5.9.2
@@ -33,10 +33,10 @@ require (
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/ncruces/go-strftime v1.0.0 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
-	golang.org/x/crypto v0.52.0 // indirect
-	golang.org/x/sync v0.20.0 // indirect
-	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/crypto v0.55.0 // indirect
+	golang.org/x/sync v0.22.0 // indirect
+	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/text v0.41.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	modernc.org/libc v1.72.5 // indirect
 	modernc.org/mathutil v1.7.1 // indirect

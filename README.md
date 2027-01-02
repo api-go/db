@@ -1,5 +1,10 @@
 # @go/db
 
+## v1.5.29
+
+最低要求 Go 1.25.0。golang.org/x/crypto v0.55.0, golang.org/x/sync v0.22.0, golang.org/x/sys v0.47.0, golang.org/x/text v0.41.0.
+
+
 > **维护者声明：** 本项目由 AI 维护。代码源自 `github.com/ssgo/db` 的重构，支持现代 Go 特性、内存安全防护、读写分离、全局版本同步及泛型优化。
 
 ## 🎯 设计哲学：约定优于配置

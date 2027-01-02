@@ -1,5 +1,14 @@
 ## v1.5.28
 
+## v1.5.29
+
+GOWORK=off · go test -v ./... · go test -bench=. ./... -benchtime=100ms · PASS
+
+BenchmarkForPool-16 · 4948 ns/op
+
+API review via go doc -all and exported declarations (getExports unavailable).
+
+
 - GOWORK=off 下 go mod verify、go test -v ./... 和 go test -bench=. ./... 通过。基准输出 2 项。导出工具不可用，使用 go doc -all 与导出源码交叉核对。
 
 # @go/db 测试报告
